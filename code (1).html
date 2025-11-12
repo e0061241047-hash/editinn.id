@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editin.id - Dari Footage Jadi Cerita</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0D0D0D;
+            color: #FFFFFF;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+        }
+        video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            z-index: 1;
+        }
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 0 10px;
+            background-color: #4FD1C5;
+            color: #0D0D0D;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        section {
+            padding: 60px 0;
+        }
+        h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .about, .services, .portfolio, .testimonials, .insights, .contact {
+            text-align: center;
+        }
+        .values {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+        .value {
+            flex: 1;
+            padding: 20px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .service {
+            background-color: #1C1C1C;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .portfolio-item {
+            background-color: #1C1C1C;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .testimonials-slider {
+            margin-top: 30px;
+        }
+        .testimonial {
+            background-color: #1C1C1C;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .insights {
+            display: flex;
+            justify-content: space-around;
+        }
+        .insight {
+            flex: 1;
+            padding: 20px;
+            background-color: #1C1C1C;
+            border-radius: 10px;
+            margin: 0 10px;
+        }
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #1C1C1C;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #0D0D0D;
+            color: #FFFFFF;
+        }
+        footer {
+            background-color: #1C1C1C;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .accent {
+            color: #4FD1C5;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <video autoplay muted loop>
+            <source src="path/to/your/reel-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-content">
+            <h1>Editin.id</h1>
+            <p>Dari Footage Jadi Cerita.</p>
+            <p>Kami membantu brand, kreator, dan pasangan mengubah gambar bergerak jadi kisah yang hidup — penuh emosi, warna, dan makna.</p>
+            <a href="#portfolio" class="btn">🎬 Lihat Portofolio</a>
+            <a href="#contact" class="btn">✉ Konsultasi Gratis</a>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Siapa Kami</h2>
+            <p>Tentang Editin.id</p>
+            <p>Di Editin.id, kami percaya bahwa setiap detik video menyimpan cerita — tinggal bagaimana kita menampilkannya. Kami adalah tim videografer dan editor yang berdedikasi untuk menyatukan rasa, ritme, dan visual menjadi karya yang meninggalkan kesan.</p>
+            <p class="accent">🎞 “Kami gak sekadar ngedit. Kami bantu kamu bercerita lewat visual.”</p>
+            <div class="values">
+                <div class="value">
+                    <h3>🎯 Kreatif & Presisi</h3>
+                </div>
+                <div class="value">
+                    <h3>🎨 Estetika dalam setiap frame</h3>
+                </div>
+                <div class="value">
+                    <h3>⚡ Proses cepat, hasil maksimal</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Layanan Kami</h2>
+            <p>Jasa Kami</p>
+            <p>Mau video yang cinematic, atau editing profesional untuk kontenmu? Kami siap bantu dari awal hingga akhir.</p>
+            <div class="services-grid">
+                <div class="service">
+                    <h3>🎥 Videografi</h3>
+                    <ul>
+                        <li>Wedding & Prewedding Cinematic</li>
+                        <li>Company Profile</li>
+                        <li>Event & Live Coverage</li>
+                        <li>Short Film & Creative Project</li>
+                        <li>Konten Sosial Media / Iklan</li>
+                    </ul>
+                </div>
+                <div class="service">
+                    <h3>✂ Video Editing</h3>
+                    <ul>
+                        <li>Color Grading & Correction</li>
+                        <li>Motion Graphic & Title Design</li>
+                        <li>Audio Mixing & Sync</li>
+                        <li>Reels, TikTok, & YouTube Editing</li>
+                        <li>Highlight & Recap Video</li>
+                    </ul>
+                </div>
+            </div>
+            <p>🎯 Setiap proyek kami tangani dengan rasa dan detail. Karena hasil terbaik datang dari proses yang bermakna.</p>
+            <a href="#contact" class="btn">📩 Request Penawaran</a>
+            <a href="https://wa.me/628xxxxxxxxx" class="btn">📞 Hubungi via WhatsApp</a>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Karya Kami</h2>
+            <p>Setiap proyek adalah kolaborasi. Inilah hasil yang sudah kami bantu wujudkan.</p>
+            <div class="portfolio-grid">
+                <!-- Placeholder for portfolio items; replace with actual videos -->
+                <div class="portfolio-item">
+                    <video controls>
+                        <source src="path/to/wedding-video.mp4" type="video/mp4">
+                    </video>
+                    <p>Wedding</p>
+                </div>
+                <div class="portfolio-item">
+                    <video controls>
+                        <source src="path/to/brand-video.mp4" type="video/mp4">
+                    </video>
+                    <p>Brand / Komersial</p>
+                </div>
+                <!-- Add more items as needed -->
+            </div>
+            <p class="accent">🎬 “Kami percaya, video terbaik bukan yang paling rumit — tapi yang paling jujur.”</p>
+            <a href="#" class="btn">Lihat Semua Karya</a>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>Apa Kata Klien</h2>
+            <p>Cerita dari Mereka</p>
+            <p>Kami beruntung bisa bekerja sama dengan banyak orang luar biasa.</p>
+            <div class="testimonials-slider">
+                <div class="testimonial">
+                    <p>“Editin.id benar-benar tahu bagaimana membuat momen kami terasa seperti film!”</p>
+                    <p>— Rina & Bima, Wedding Client</p>
+                    <video controls>
+                        <source src="path/to/testimonial-video1.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="testimonial">
+                    <p>“Prosesnya cepat, komunikatif, dan hasilnya di atas ekspektasi.”</p>
+                    <p>— Satria, Brand Manager PT Loka Kreatif</p>
+                    <video controls>
+                        <source src="path/to/testimonial-video2.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="insights" class="insights">
+        <div class="container">
+            <h2>Insight & Tips</h2>
+            <p>Dari Timeline ke Cerita</p>
+            <div class="insights">
+                <div class="insight">
+                    <h3>5 Tips Biar Video Brand Kamu Lebih “Nempel” di Penonton</h3>
+                    <p>Artikel ringan...</p>
+                    <a href="#" class="btn">Baca Selengkapnya</a>
+                </div>
+                <div class="insight">
+                    <h3>Cara Color Grading Bikin Video Terasa Lebih Hidup</h3>
+                    <p>Artikel ringan...</p>
+                    <a href="#" class="btn">Baca Selengkapnya</a>
+                </div>
+                <div class="insight">
+                    <h3>Behind The Scene: Proses Editing di Editin.id</h3>
+                    <p>Artikel ringan...</p>
+                    <a href="#" class="btn">Baca Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <p>Ayo Mulai Ceritamu</p>
+            <p>Punya ide, footage mentah, atau acara yang ingin diabadikan? Kami siap bantu dari perencanaan hingga hasil akhir.</p>
+            <p>📩 Email: hello@editin.id</p>
+            <p>📱 WhatsApp: +62 8xx-xxxx-xxxx</p>
+            <p>📍 Lokasi: Jakarta</p>
+            <p>🌐 Instagram: @editin.id</p>
+            <form action="#" method="post">
+                <input type="text" name="nama" placeholder="Nama" required>
+                <input type="email" name="email" placeholder="Email / No HP" required>
+                <input type="text" name="layanan" placeholder="Jenis Layanan" required>
+                <textarea name="pesan" placeholder="Pesan" rows="5" required></textarea>
+                <button type="submit" class="btn">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>🎬 Editin.id</p>
+            <p>Karena setiap frame punya cerita.</p>
+        </div>
+    </footer>
+</body>
+</html>
